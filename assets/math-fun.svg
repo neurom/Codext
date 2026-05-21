@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="180" viewBox="0 0 320 180" role="img" aria-labelledby="title desc">
+  <title id="title">Numeri sorridenti</title>
+  <desc id="desc">Illustrazione colorata con numeri e stelle</desc>
+  <rect width="320" height="180" rx="18" fill="#f0f9ff"/>
+  <circle cx="58" cy="55" r="32" fill="#fde68a"/>
+  <circle cx="48" cy="50" r="4" fill="#1f2937"/>
+  <circle cx="68" cy="50" r="4" fill="#1f2937"/>
+  <path d="M45 65 Q58 75 71 65" stroke="#1f2937" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="130" y="72" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#2563eb">2 3 5</text>
+  <text x="124" y="112" font-family="Arial, sans-serif" font-size="20" fill="#0f766e">Numeri primi!</text>
+  <polygon points="250,35 258,52 276,54 263,67 267,85 250,76 233,85 237,67 224,54 242,52" fill="#f59e0b"/>
+  <polygon points="283,110 288,121 300,123 291,131 293,143 283,137 273,143 275,131 266,123 278,121" fill="#fb7185"/>
+</svg>
